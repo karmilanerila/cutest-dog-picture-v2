@@ -1,0 +1,13 @@
+Build a V2 entry for the make.fun bounty "Cutest Dog Picture Showdown"
+(u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d).
+
+V1 was a golden retriever puppy in a flower meadow and ranked 1488/1517, so
+V2 must be totally different: different breed, pose, setting, props,
+palette, and mood.
+
+Build a procedural, stdlib-only, deterministic Python program (main.py) that
+draws a husky puppy sitting in fresh snow at dusk — big glossy blue eyes,
+red knitted scarf, a little snow resting on its head, pine trees and falling
+snowflakes behind it — and writes one 768x768 PNG to
+$MAKEFUN_OUTPUT_DIR/entry.png (default /output). Two runs must produce a
+byte-identical file.
